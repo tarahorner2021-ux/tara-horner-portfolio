@@ -290,3 +290,6 @@
 .band-ink .results.is-observed .result{ background: rgba(255,252,242,0.08); box-shadow: none; } .band-ink .result-line{ color: var(--cream); }/* Before/after pair: same frame size, no cropping. The shorter screen sits on its own background colour. */
 .versus.is-matched .shot img{ display: block; width: 100%; aspect-ratio: 1200 / 716; object-fit: contain; object-position: top; background: #F9FDFF; }
 .role-strip.is-centered{ justify-content: center; text-align: center; }
+
+/* story without step numbers */
+.story.is-plain .story-item::before, .story.is-plain .story-item::after{ content: none; display: none; }
